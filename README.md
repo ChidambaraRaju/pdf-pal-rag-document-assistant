@@ -1,5 +1,7 @@
 # PDF Pal 📄🤝
 
+![PDF Pal](https://github.com/ChidambaraRaju/pdf-pal-rag-document-assistant/blob/main/Asset/Image.png)
+
 **Your friendly AI-powered assistant to chat with any PDF document. Ask questions, get summaries, and find information in seconds.**
 
 [![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)](https://www.python.org/)
@@ -10,7 +12,7 @@
 
 ## 🎬 Demo
 
-![PDF Pal Demo](https://placehold.co/800x450/2d3748/ffffff?text=Add+a+GIF+of+your+app+here!)  
+![PDF Pal Demo](https://github.com/ChidambaraRaju/pdf-pal-rag-document-assistant/blob/main/Asset/PDF%20Pal%20Gif.gif)  
 
 ---
 
