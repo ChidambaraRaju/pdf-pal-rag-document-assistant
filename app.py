@@ -34,9 +34,14 @@ def get_text_chunks(text):
     text_chunks = text_splitter.split_text(text)
     return text_chunks
 
+@st.cache_resource(show_spinner=False)
+def get_embedding_model():
+    """Load and cache the HuggingFace embedding model."""
+    return HuggingFaceEmbeddings(model_name="sentence-transformers/all-MiniLM-L6-v2")
+
 def get_vectorstore(text_chunks):
     """Creates a vector store from the text chunks"""
-    embeddings = HuggingFaceEmbeddings(model_name="sentence-transformers/all-MiniLM-L6-v2")
+    embeddings = get_embedding_model()
     vector_Store = FAISS.from_texts(texts=text_chunks, embedding=embeddings)
     return vector_Store
 
@@ -98,7 +103,7 @@ def handle_userinput(user_question):
 def main():
     load_dotenv()
     os.environ["GROQ_API_KEY"] = os.getenv("GROQ_API_KEY")
-    st.set_page_config(page_title="Chat with your PDFs", page_icon=":books:")
+    st.set_page_config(page_title="PDF Pal", page_icon=":books:")
 
     # Initialize session state variables
     if "retrieval_chain" not in st.session_state:
@@ -106,7 +111,7 @@ def main():
     if "chat_history" not in st.session_state:
         st.session_state.chat_history = []
 
-    st.header("Chat with your PDFs (Modern RAG 🚀)")
+    st.header("PDF Pal - Your PDF Assistant 🚀")
     user_question = st.text_input("Ask a question about your documents:")
     if user_question:
         handle_userinput(user_question)
