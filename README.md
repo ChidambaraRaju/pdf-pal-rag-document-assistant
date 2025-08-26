@@ -59,15 +59,9 @@ Follow these instructions to set up and run PDF Pal locally.
 ```bash
 git clone https://github.com/ChidambaraRaju/pdf-pal-rag-document-assistant
 cd pdf-pal-rag-document-assistant
-``` 
+```
 
-### 2. Create Project Files  
-Inside the project directory, create three files:  
-- `app.py`  
-- `requirements.txt`  
-- `.env`  
-
-### 3. Create a Virtual Environment  
+### 2. Create a Virtual Environment  
 
 - **macOS/Linux:**  
   - `python3 -m venv venv`  
@@ -77,12 +71,12 @@ Inside the project directory, create three files:
   - `python -m venv venv`  
   - `.\venv\Scripts\activate`  
 
-### 4. Install Dependencies  
+### 3. Install Dependencies  
 Install all required Python libraries:  
 
 `pip install -r requirements.txt`  
 
-### 5. Configure Environment Variables  
+### 4. Configure Environment Variables  
 Sign up on **GroqCloud**, create an API key, and add it to your `.env` file:  
 
 
