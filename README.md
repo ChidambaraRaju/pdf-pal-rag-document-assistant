@@ -11,7 +11,6 @@
 ## 🎬 Demo
 
 ![PDF Pal Demo](https://placehold.co/800x450/2d3748/ffffff?text=Add+a+GIF+of+your+app+here!)  
-*Tip: Record a short GIF or screenshot of your app in action and replace the placeholder above.*
 
 ---
 
