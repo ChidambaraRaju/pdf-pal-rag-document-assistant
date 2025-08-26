@@ -56,7 +56,10 @@ PDF Pal is built on a **Retrieval-Augmented Generation (RAG)** architecture. Thi
 Follow these instructions to set up and run PDF Pal locally.
 
 ### 1. Clone the Repository  
-Clone the repository and move into the project folder.  
+```bash
+git clone https://github.com/ChidambaraRaju/pdf-pal-rag-document-assistant
+cd pdf-pal-rag-document-assistant
+``` 
 
 ### 2. Create Project Files  
 Inside the project directory, create three files:  
